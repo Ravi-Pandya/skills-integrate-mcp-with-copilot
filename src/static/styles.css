@@ -24,8 +24,41 @@ header {
   border-radius: 5px;
 }
 
+header .teacher-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 0 20px 12px;
+}
+
+header .teacher-login-form {
+  max-width: 360px;
+  margin: 0 auto;
+  padding: 16px;
+  text-align: left;
+  color: #333;
+  background-color: white;
+  border-radius: 5px;
+}
+
+header .teacher-login-form .form-group {
+  margin-bottom: 10px;
+}
+
+header .teacher-login-form input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
 header h1 {
   margin-bottom: 10px;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 main {
@@ -111,18 +144,20 @@ section h3 {
 }
 
 .delete-btn {
-  background: none;
-  border: none;
-  color: #c62828;
+  background-color: #c62828;
   cursor: pointer;
-  font-size: 14px;
-  padding: 2px 5px;
+  font-size: 13px;
+  padding: 5px 8px;
   transition: all 0.2s;
   border-radius: 3px;
 }
 
 .delete-btn:hover {
-  background-color: #ffebee;
+  background-color: #8e0000;
+}
+
+.secondary-button {
+  background-color: #666;
 }
 
 .participants-section p {
